@@ -16,4 +16,4 @@ L'inefficacia opera soltanto a vantaggio del consumatore e puo' essere rilevata 
 
 Il venditore ha diritto di regresso nei confronti del fornitore per i danni che ha subito in conseguenza della declaratoria d'inefficacia delle clausole dichiarate abusive.
 
-E' inefficace ogni clausola contrattuale che, prevedendo l'applicabilita' al contratto di una legislazione di un Paese extracomunitario, abbia l'effetto di privare il consumatore della protezione assicurata dal presente articolo, laddove il contratto presenti un collegamento piu' stretto con il territorio di uno Stato membro dell'Unione europea.
+E' inefficace ogni clausola contrattuale che, prevedendo l'applicabilita' al contratto di una legislazione di un Paese extracomunitario, abbia l'effetto di privare il consumatore della protezione assicurata dal presente capo, laddove il contratto presenti un collegamento piu' stretto con il territorio di uno Stato membro dell'Unione europea.
