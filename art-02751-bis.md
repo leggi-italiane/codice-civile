@@ -23,3 +23,7 @@ mezzadro o del colono indicati dall'articolo 2765;
 servizi prestati e della vendita dei manufatti.
 
 5-bis) i crediti delle societa' cooperative agricole e dei loro consorzi per i corrispettivi della vendita dei prodotti.
+
+5-ter. i crediti delle imprese fornitrici di lavoro temporaneo di cui alla legge 24 giugno 1997, n. 196, per gli oneri retributivi e
+
+previdenziali addebitati alle imprese utilizzatrici.
