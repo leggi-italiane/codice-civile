@@ -2360,6 +2360,7 @@
 - [Art. 2389.](art-02389.md)
 - [Art. 2390.](art-02390.md)
 - [Art. 2391.](art-02391.md)
+- [Art. 2391-bis.](art-02391-bis.md)
 - [Art. 2392.](art-02392.md)
 - [Art. 2393.](art-02393.md)
 - [Art. 2393-bis.](art-02393-bis.md)

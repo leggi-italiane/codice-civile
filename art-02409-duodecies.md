@@ -26,6 +26,6 @@ a) coloro che si trovano nelle condizioni previste dall'articolo 2382;
 
 b) i componenti del consiglio di gestione;
 
-c) coloro che si trovano nelle condizioni previste dalla lettera c) del primo comma dell'articolo 2399.
+c) coloro che sono legati alla societa' o alle societa' da questa controllate o a quelle sottoposte a comune controllo da un rapporto di lavoro o da un rapporto continuativo di consulenza o di prestazione d'opera retribuita che ne compromettano l'indipendenza.
 
 Lo statuto puo' prevedere altre cause di ineleggibilita' o decadenza, nonche' cause di incompatibilita' e limiti e criteri per il cumulo degli incarichi.
