@@ -2619,6 +2619,8 @@
 - [Art. 2613.](art-02613.md)
 - [Art. 2614.](art-02614.md)
 - [Art. 2615.](art-02615.md)
+- [Art. 2615-bis.](art-02615-bis.md)
+- [Art. 2615-ter.](art-02615-ter.md)
 - [Art. 2616.](art-02616.md)
 - [Art. 2617.](art-02617.md)
 - [Art. 2618.](art-02618.md)
