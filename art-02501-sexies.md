@@ -10,7 +10,7 @@ b) le eventuali difficolta' di valutazione.
 
 La relazione deve contenere, inoltre, un parere sull'adeguatezza del metodo o dei metodi seguiti per la determinazione del rapporto di cambio e sull'importanza relativa attribuita a ciascuno di essi nella determinazione del valore adottato.
 
-L'esperto o gli esperti sono scelti tra i soggetti iscritti nell'albo dei revisori contabili o tra le societa' di revisione iscritte nell'apposito albo e, se la societa' incorporante o la societa' risultante dalla fusione e' una societa' per azioni o in accomandita per azioni, sono designati dal tribunale del luogo in cui ha sede la societa'. Se la societa' e' quotata in mercati regolamentati, l'esperto e' scelto fra le societa' di revisione.
+L'esperto o gli esperti sono scelti tra i soggetti di cui al primo comma dell'articolo 2409-bis e, se la societa' incorporante o la societa' risultante dalla fusione e' una societa' per azioni o in accomandita per azioni, sono designati dal tribunale del luogo in cui ha sede la societa'. Se la societa' e' quotata in mercati regolamentati, l'esperto e' scelto fra le societa' di revisione iscritte nell'apposito albo.
 
 In ogni caso, le societa' partecipanti alla fusione possono congiuntamente richiedere al tribunale del luogo in cui ha sede la societa' risultante dalla fusione o quella incorporante la nomina di uno o piu' esperti comuni.
 

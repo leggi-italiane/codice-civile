@@ -10,7 +10,7 @@ Coloro che esercitano il diritto di opzione, purche' ne facciano contestuale ric
 
 Qualora i soci non acquistino in tutto o in parte le azioni del recedente, gli amministratori possono collocarle presso terzi; nel caso di azioni quotate in mercati regolamentati, il loro collocamento avviene mediante offerta nei mercati medesimi.
 
-In caso di mancato collocamento ai sensi delle disposizioni dei commi precedenti, le azioni del recedente vengono rimborsate mediante acquisto da parte della societa' utilizzando riserve disponibili anche in deroga a quanto previsto dal terzo comma dell'articolo 2357.
+In caso di mancato collocamento ai sensi delle disposizioni dei commi precedenti entro centottanta giorni dalla comunicazione del recesso, le azioni del recedente vengono rimborsate mediante acquisto da parte della societa' utilizzando riserve disponibili anche in deroga a quanto previsto dal terzo comma dell'articolo 2357.
 
 In assenza di utili e riserve disponibili, deve essere convocata l'assemblea straordinaria per deliberare la riduzione del capitale sociale, ovvero lo scioglimento della societa'.
 

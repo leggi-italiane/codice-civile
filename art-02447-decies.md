@@ -28,7 +28,7 @@ a) che copia del contratto sia depositata per l'iscrizione presso l'ufficio del 
 
 b) che la societa' adotti sistemi di incasso e di contabilizzazione idonei ad individuare in ogni momento i proventi dell'affare ed a tenerli separati dal restante patrimonio della societa'.
 
-Alle condizioni di cui al comma precedente, sui proventi, sui frutti di essi e degli investimenti eventualmente effettuati in attesa del rimborso al finanziatore, non sono ammesse azioni da parte dei creditori sociali; alle medesime condizioni, delle obbligazioni nei confronti del finanziatore risponde esclusivamente il patrimonio separato, tranne l'ipotesi di garanzia parziale di cui al secondo comma, lettera g).
+Alle condizioni di cui al comma precedente, sui proventi, sui frutti di essi e degli investimenti eventualmente effettuati in attesa del rimborso al finanziatore, non sono ammesse azioni da parte dei creditori sociali; alle medesime condizioni, delle obbligazioni nei confronti del finanziatore risponde esclusivamente il patrimonio separato, salva l'ipotesi di garanzia parziale di cui al secondo comma, lettera g).
 
 I creditori della societa', sino al rimborso del finanziamento, o alla scadenza del termine di cui al secondo comma, lettera h) sui beni strumentali destinati alla realizzazione dell'operazione possono esercitare esclusivamente azioni conservative a tutela dei loro diritti.
 

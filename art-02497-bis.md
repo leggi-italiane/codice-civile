@@ -2,9 +2,9 @@
 
 (Pubblicita').
 
-La societa' deve indicare la propria soggezione all'altrui attivita' di direzione e coordinamento negli atti e nella corrispondenza, nonche' mediante iscrizione, a cura degli amministratori, presso la sezione del registro delle imprese di cui al comma successivo.
+La societa' deve indicare la societa' o l'ente alla cui attivita' di direzione e coordinamento e' soggetta negli atti e nella corrispondenza, nonche' mediante iscrizione, a cura degli amministratori, presso la sezione del registro delle imprese di cui al comma successivo.
 
-E' istituita presso il registro delle imprese apposita sezione nella quale sono indicati i soggetti che esercitano attivita' di direzione e coordinamento e quelle che vi sono soggette.
+E' istituita presso il registro delle imprese apposita sezione nella quale sono indicate le societa' o gli enti che esercitano attivita' di direzione e coordinamento e quelle che vi sono soggette.
 
 Gli amministratori che omettono l'indicazione di cui al comma primo ovvero l'iscrizione di cui al comma secondo, o le mantengono quando la soggezione e' cessata, sono responsabili dei danni che la mancata conoscenza di tali fatti abbia recato ai soci o ai terzi.
 

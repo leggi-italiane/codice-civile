@@ -10,6 +10,6 @@ La decisione dei soci che approva il bilancio decide sulla distribuzione degli u
 
 Possono essere distribuiti esclusivamente gli utili realmente conseguiti e risultanti da bilancio regolarmente approvato.
 
-Se si verifica una perdita del capitale sociale, non puo' farsi luogo a distribuzione degli utili fino a che il capitale non sia reintegrato o ridotto in misura corrispondente.
+Se si verifica una perdita del capitale sociale, non puo' farsi luogo a ripartizione degli utili fino a che il capitale non sia reintegrato o ridotto in misura corrispondente.
 
 Gli utili erogati in violazione delle disposizioni del presente articolo non sono ripetibili se i soci li hanno riscossi in buona fede in base a bilancio regolarmente approvato, da cui risultano utili netti corrispondenti.

@@ -8,4 +8,4 @@ Qualora possano recare danno alla societa', sono impugnabili a norma del precede
 
 Le decisioni aventi oggetto illecito o impossibile e quelle prese in assenza assoluta di informazione possono essere impugnate da chiunque vi abbia interesse entro tre anni dalla trascrizione indicata nel primo periodo del secondo comma. Possono essere impugnate senza limiti di tempo le deliberazioni che modificano l'oggetto sociale prevedendo attivita' impossibili o illecite.
 
-Si applicano, in quanto compatibili, gli articoli 2377, quarto, sesto, settimo e ottavo comma, 2378, 2379-bis, 2379-ter e 2434-bis.
+Si applicano, in quanto compatibili, gli articoli 2377, primo, quinto, settimo, ottavo e nono comma, 2378, 2379-bis, 2379-ter e 2434-bis.

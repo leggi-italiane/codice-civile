@@ -2525,6 +2525,7 @@
 - [Art. 2497-quater.](art-02497-quater.md)
 - [Art. 2497-quinquies.](art-02497-quinquies.md)
 - [Art. 2497-sexies.](art-02497-sexies.md)
+- [Art. 2497-septies.](art-02497-septies.md)
 - [Art. 2498.](art-02498.md)
 - [Art. 2499.](art-02499.md)
 - [Art. 2500.](art-02500.md)
