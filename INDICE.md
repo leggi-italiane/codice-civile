@@ -309,6 +309,8 @@
 - [Art. 336.](art-00336.md)
 - [Art. 337.](art-00337.md)
 - [Art. 342.](art-00342.md)
+- [Art. 342-bis.](art-00342-bis.md)
+- [Art. 342-ter.](art-00342-ter.md)
 - [Art. 343.](art-00343.md)
 - [Art. 344.](art-00344.md)
 - [Art. 345.](art-00345.md)
