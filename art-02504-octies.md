@@ -10,4 +10,4 @@ Degli elementi del passivo, la cui destinazione non e' desumibile dal progetto, 
 
 Dal progetto di scissione devono risultare i criteri di distribuzione delle azioni o quote delle societa' beneficiarie. Il progetto deve prevedere che ciascun socio possa in ogni caso optare per la partecipazione a tutte le societa' interessate all'operazione in proporzione della sua quota di partecipazione originaria.
 
-Il progetto di scissione deve essere pubblicato a norma dell'ultimo comma dell'art. 2501-bis.
+COMMA ABROGATO DALLA L. 24 NOVEMBRE 2000, N. 340.

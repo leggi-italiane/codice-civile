@@ -8,4 +8,4 @@ Quando si costituisce o ricostituisce la pluralita' dei soci, gli amministratori
 
 L'unico socio o colui che cessi di essere tale puo' provvedere alla pubblicita' prevista nei commi precedenti.
 
-Le dichiarazioni degli amministratori devono essere depositate entro quindici giorni dall'iscrizione nel libro dei soci e devono indicare la data di tale iscrizione.
+Le dichiarazioni degli amministratori devono essere depositate entro trenta giorni dall'iscrizione nel libro dei soci e devono indicare la data di tale iscrizione.
