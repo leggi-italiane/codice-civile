@@ -177,7 +177,6 @@
 - [Art. 142.](art-00142.md)
 - [Art. 143.](art-00143.md)
 - [Art. 143-bis.](art-00143-bis.md)
-- [Art. 143-ter.](art-00143-ter.md)
 - [Art. 144.](art-00144.md)
 - [Art. 145.](art-00145.md)
 - [Art. 146.](art-00146.md)
