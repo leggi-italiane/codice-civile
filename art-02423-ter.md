@@ -4,7 +4,7 @@
 
 Salve le disposizioni di leggi speciali per le societa' che esercitano particolari attivita', nello stato patrimoniale e nel conto economico devono essere iscritte separatamente, e nell'ordine indicato, le voci previste negli articoli 2424 e 2425.
 
-Le voci precedute da numeri arabi possono essere ulteriormente suddivise, senza eliminazione della voce complessiva e dell'importo corrispondente; esse possono essere raggruppate soltanto quando il raggruppamento, a causa del loro importo, e' irrilevante ai fini indicati nel secondo comma dell'art. 2423 o quando esso favorisce la chiarezza del bilancio. In questo secondo caso la nota integrativa deve contenere distintamente le voci oggetto di raggruppamento.
+Le voci precedute da numeri arabi possono essere ulteriormente suddivise, senza eliminazione della voce complessiva e dell'importo corrispondente; esse possono essere raggruppate soltanto quando il raggruppamento, a causa del loro importo, e' irrilevante ai fini indicati nel secondo comma dell'articolo 2423 o quando esso favorisce la chiarezza del bilancio. In questo secondo caso la nota integrativa deve contenere distintamente le voci oggetto di raggruppamento.
 
 Devono essere aggiunte altre voci qualora il loro contenuto non sia compreso in alcuna di quelle previste dagli articoli 2424 e 2425.
 
