@@ -4,9 +4,7 @@ Crediti per retribuzioni e provvigioni, crediti dei coltivatori diretti, delle s
 
 Hanno privilegio generale sui mobili i crediti riguardanti:
 
-1) le retribuzioni dovute, sotto qualsiasi forma, ai prestatori di lavoro subordinato e tutte le indennita' dovute per effetto della cessazione del rapporto di lavoro, nonche' il credito del lavoratore per i danni conseguenti alla mancata corresponsione, da parte del datore di lavoro, dei contributi previdenziali ed assicurativi obbligatori ed il credito per il risarcimento del danno subito per effetto di un licenziamento inefficace, nullo o annullabile;
-
-2) le retribuzioni dei professionisti e di ogni altro prestatore d'opera intellettuale dovute per gli ultimi due anni di prestazione;
+1) le retribuzioni dovute, sotto qualsiasi forma, ai prestatori di lavoro subordinato e tutte le indennita' dovute per effetto della cessazione del rapporto di lavoro, nonche' il credito del lavoratore per i danni conseguenti alla mancata corresponsione, da parte del datore di lavoro, dei contributi previdenziali ed assicurativi obbligatori ed il credito per il risarcimento del danno subito per effetto di un licenziamento inefficace, nullo o annullabile; 2) le retribuzioni dei professionisti e di ogni altro prestatore d'opera intellettuale dovute per gli ultimi due anni di prestazione;
 
 3) le provvigioni derivanti dal rapporto di agenzia dovute per l'ultimo anno di prestazione e le indennita' dovute per la cessazione del rapporto medesimo;
 
