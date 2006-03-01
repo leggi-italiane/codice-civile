@@ -2729,6 +2729,7 @@
 - [Art. 2644.](art-02644.md)
 - [Art. 2645.](art-02645.md)
 - [Art. 2645-bis.](art-02645-bis.md)
+- [Art. 2645-ter.](art-02645-ter.md)
 - [Art. 2646.](art-02646.md)
 - [Art. 2647.](art-02647.md)
 - [Art. 2648.](art-02648.md)
