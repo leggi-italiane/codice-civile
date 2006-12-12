@@ -4,9 +4,9 @@
 
 Le societa', che non abbiano emesso titoli negoziati in mercati regolamentati, possono redigere il bilancio in forma abbreviata quando, nel primo esercizio o, successivamente, per due esercizi consecutivi, non abbiano superato due dei seguenti limiti:
 
-1) totale dell'attivo dello stato patrimoniale: 3.125.000 euro;
+1) totale dell'attivo dello stato patrimoniale: 3.650.000 euro;
 
-2) ricavi delle vendite e delle prestazioni: 6.250.000 euro;
+2) ricavi delle vendite e delle prestazioni: 7.300.000 euro;
 
 3) dipendenti occupati in media durante l'esercizio: 50 unita'.
 
