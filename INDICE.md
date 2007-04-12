@@ -2469,7 +2469,6 @@
 - [Art. 2447-decies.](art-02447-decies.md)
 - [Art. 2448.](art-02448.md)
 - [Art. 2449.](art-02449.md)
-- [Art. 2450.](art-02450.md)
 - [Art. 2450-bis.](art-02450-bis.md)
 - [Art. 2451.](art-02451.md)
 - [Art. 2452.](art-02452.md)

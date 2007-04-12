@@ -10,6 +10,22 @@ b) verifica se il bilancio di esercizio e, ove redatto, il bilancio consolidato 
 
 c) esprime con apposita relazione un giudizio sul bilancio di esercizio e sul bilancio consolidato, ove redatto.
 
+La relazione comprende:
+
+a) un paragrafo introduttivo che identifica il bilancio sottoposto a revisione e il quadro delle regole di redazione applicate dalla societa';
+
+b) una descrizione della portata della revisione svolta con l'indicazione dei principi di revisione osservati;
+
+c) un giudizio sul bilancio che indica chiaramente se questo e' conforme alle norme che ne disciplinano la redazione e se rappresenta in modo veritiero e corretto la situazione patrimoniale e finanziaria e il risultato economico dell'esercizio;
+
+d) eventuali richiami di informativa che il revisore sottopone all'attenzione dei destinatari del bilancio, senza che essi costituiscano rilievi;
+
+e) un giudizio sulla coerenza della relazione sulla gestione con il bilancio.
+
+Nel caso in cui il revisore esprima un giudizio sul bilancio con rilievi, un giudizio negativo o rilasci una dichiarazione di impossibilita' di esprimere un giudizio, la relazione illustra analiticamente i motivi della decisione.
+
+La relazione e' datata e sottoscritta dal revisore.
+
 La relazione sul bilancio e' depositata presso la sede della societa' a norma dell'articolo 2429.
 
 Il revisore o la societa' incaricata del controllo contabile puo' chiedere agli amministratori documenti e notizie utili al controllo e puo' procedere ad ispezioni; documenta l'attivita' svolta in apposito libro, tenuto presso la sede della societa' o in luogo diverso stabilito dallo statuto, secondo le disposizioni dell'articolo 2421, terzo comma.
