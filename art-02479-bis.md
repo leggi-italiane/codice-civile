@@ -2,7 +2,7 @@
 
 (Assemblea dei soci).
 
-L'atto costitutivo determina i modi di convocazione dell'assemblea dei soci, tali comunque da assicurare la tempestiva informazione sugli argomenti da trattare. In mancanza la convocazione e' effettuata mediante lettera raccomandata spedita ai soci almeno otto giorni prima dell'adunanza nel domicilio risultante dal libro dei soci.
+L'atto costitutivo determina i modi di convocazione dell'assemblea dei soci, tali comunque da assicurare la tempestiva informazione sugli argomenti da trattare. In mancanza la convocazione e' effettuata mediante lettera raccomandata spedita ai soci almeno otto giorni prima dell'adunanza nel domicilio risultante dal registro delle imprese.
 
 Se l'atto costitutivo non dispone diversamente, il socio puo' farsi rappresentare in assemblea e la relativa documentazione e' conservata secondo quanto prescritto dall'articolo 2478, primo comma, numero 2).
 
