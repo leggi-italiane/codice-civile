@@ -2768,6 +2768,8 @@
 - [Art. 2666.](art-02666.md)
 - [Art. 2667.](art-02667.md)
 - [Art. 2668.](art-02668.md)
+- [Art. 2668-bis.](art-02668-bis.md)
+- [Art. 2668-ter.](art-02668-ter.md)
 - [Art. 2669.](art-02669.md)
 - [Art. 2670.](art-02670.md)
 - [Art. 2671.](art-02671.md)
