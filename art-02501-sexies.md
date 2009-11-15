@@ -19,3 +19,5 @@ Ciascun esperto ha diritto di ottenere dalle societa' partecipanti alla fusione 
 L'esperto risponde dei danni causati alle societa' partecipanti alle fusioni, ai loro soci e ai terzi. Si applicano le disposizioni dell'articolo 64 del codice di procedura civile.
 
 Ai soggetti di cui ai precedenti terzo e quarto comma e' altresi' affidata, in ipotesi di fusione di societa' di persone con societa' di capitali, la relazione di stima del patrimonio della societa' di persone a norma dell'articolo 2343.
+
+La relazione di cui al primo comma non e' richiesta se vi rinunciano all'unanimita' i soci di ciascuna societa' partecipante alla fusione.
