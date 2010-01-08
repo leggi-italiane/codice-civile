@@ -6,7 +6,7 @@ La societa' controllata non puo' acquistare azioni o quote della societa' contro
 
 L'acquisto deve essere autorizzato dall'assemblea a norma del secondo comma dell'articolo 2357.
 
-In nessun caso il valore nominale delle azioni o quote acquistate a norma dei commi precedenti puo' eccedere la decima parte del capitale della societa' controllante, tenendosi conto a tal fine delle azioni o quote possedute dalla medesima societa' controllante e dalle societa' da essa controllate.
+In nessun caso il valore nominale delle azioni acquistate a norma dei commi primo e secondo puo' eccedere la quinta parte del capitale della societa' controllante qualora questa sia una societa' che faccia ricorso al mercato del capitale di rischio, tenendosi conto a tal fine delle azioni possedute dalla medesima societa' controllante o dalle societa' da essa controllate.
 
 Una riserva indisponibile, pari all'importo delle azioni o quote della societa' controllante iscritto all'attivo del bilancio deve essere costituita e mantenuta finche' le azioni o quote non siano trasferite.
 
