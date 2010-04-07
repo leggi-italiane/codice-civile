@@ -12,6 +12,6 @@ Nelle societa' ove e' previsto il consiglio di sorveglianza, l'assemblea ordinar
 
 4) delibera sulla distribuzione degli utili;
 
-5) nomina il revisore.
+5) nomina il soggetto incaricato di effettuare la revisione legale dei conti.
 
 Si applica il secondo comma dell'articolo 2364.

@@ -4,7 +4,7 @@
 
 Il socio ha diritto alla liquidazione delle azioni per le quali esercita il recesso.
 
-Il valore di liquidazione delle azioni e' determinato dagli amministratori, sentito il parere del collegio sindacale e del soggetto incaricato della revisione contabile, tenuto conto della consistenza patrimoniale della societa' e delle sue prospettive reddituali, nonche' dell'eventuale valore di mercato delle azioni.
+Il valore di liquidazione delle azioni e' determinato dagli amministratori, sentito il parere del collegio sindacale e del soggetto incaricato della revisione legale dei conti, tenuto conto della consistenza patrimoniale della societa' e delle sue prospettive reddituali, nonche' dell'eventuale valore di mercato delle azioni.
 
 Il valore di liquidazione delle azioni quotate in mercati regolamentati e' determinato facendo esclusivo riferimento alla media aritmetica dei prezzi di chiusura nei sei mesi che precedono la pubblicazione ovvero ricezione dell'avviso di convocazione dell'assemblea le cui deliberazioni legittimano il recesso.
 

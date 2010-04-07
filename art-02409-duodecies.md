@@ -8,7 +8,7 @@ Fatta eccezione per i primi componenti che sono nominati nell'atto costitutivo, 
 
 I componenti del consiglio di sorveglianza restano in carica per tre esercizi e scadono alla data della successiva assemblea prevista dal secondo comma dell'articolo 2364-bis. La cessazione per scadenza del termine ha effetto dal momento in cui il consiglio di sorveglianza e' stato ricostituito.
 
-Almeno un componente effettivo del consiglio di sorveglianza deve essere scelto tra gli iscritti nel registro dei revisori contabili istituito presso il Ministero della giustizia.
+Almeno un componente effettivo del consiglio di sorveglianza deve essere scelto tra i revisori legali iscritti nell'apposito registro.
 
 I componenti del consiglio di sorveglianza sono rieleggibili, salvo diversa disposizione dello statuto, e sono revocabili dall'assemblea in qualunque tempo con deliberazione adottata con la maggioranza prevista dal quarto comma dell'articolo 2393, anche se nominati nell'atto costitutivo, salvo il diritto al risarcimento dei danni, se la revoca avviene senza giusta causa.
 

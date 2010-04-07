@@ -6,7 +6,7 @@ Devono restare depositati in copia nella sede delle societa' partecipanti alla f
 
 1) il progetto di fusione con le relazioni indicate negli articoli 2501-quinquies e 2501-sexies;
 
-2) i bilanci degli ultimi tre esercizi delle societa' partecipanti alla fusione, con le relazioni dei soggetti cui compete l'amministrazione e il controllo contabile;
+2) i bilanci degli ultimi tre esercizi delle societa' partecipanti alla fusione, con le relazioni dei soggetti cui compete l'amministrazione e la revisione legale;
 
 3) le situazioni patrimoniali delle societa' partecipanti alla fusione redatte a norma dell'articolo 2501-quater.
 
