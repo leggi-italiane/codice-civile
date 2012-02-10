@@ -12,7 +12,7 @@ Hanno privilegio generale sui mobili i crediti riguardanti:
 
 4) i crediti del coltivatore diretto, sia proprietario che affittuario, mezzadro, colono, soccidario o comunque compartecipante, per i corrispettivi della vendita dei prodotti, nonche' i crediti del mezzadro o del colono indicati dall'articolo 2765;
 
-5) i crediti dell'impresa artigiana e delle societa' od enti cooperativi di produzione e di lavoro, per i corrispettivi dei servizi prestati e della vendita dei manufatti.
+5) i crediti dell'impresa artigiana, definita ai sensi delle disposizioni legislative vigenti, nonche' delle societa' ed enti cooperativi di produzione e lavoro per i corrispettivi dei servizi prestati e della vendita dei manufatti;
 
 5-bis) i crediti delle societa' cooperative agricole e dei loro consorzi per i corrispettivi della vendita dei prodotti.
 
