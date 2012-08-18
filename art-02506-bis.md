@@ -12,4 +12,4 @@ Dal progetto di scissione devono risultare i criteri di distribuzione delle azio
 
 Qualora il progetto preveda una attribuzione delle partecipazioni ai soci non proporzionale alla loro quota di partecipazione originaria, il progetto medesimo deve prevedere il diritto dei soci che non approvino la scissione di far acquistare le proprie partecipazioni per un corrispettivo determinato alla stregua dei criteri previsti per il recesso, indicando coloro a cui carico e' posto l'obbligo di acquisto.
 
-Il progetto di scissione deve essere pubblicato a norma dell'ultimo comma dell'articolo 2501-ter.
+Il progetto di scissione e' depositato per l'iscrizione nel registro delle imprese ovvero pubblicato sul sito Internet della societa' a norma dell'articolo 2501-ter, commi terzo e quarto.

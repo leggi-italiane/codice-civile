@@ -2,7 +2,7 @@
 
 (Relazione degli esperti).
 
-Uno o piu' esperti per ciascuna societa' devono redigere una relazione sulla congruita' del rapporto di cambio delle azioni o delle quote, che indichi:
+Uno o piu' esperti per ciascuna societa' redigono una relazione sulla congruita' del rapporto di cambio delle azioni o delle quote, che indichi:
 
 a) il metodo o i metodi seguiti per la determinazione del rapporto di cambio proposto e i valori risultanti dall'applicazione di ciascuno di essi;
 
@@ -20,4 +20,4 @@ L'esperto risponde dei danni causati alle societa' partecipanti alle fusioni, ai
 
 Ai soggetti di cui ai precedenti terzo e quarto comma e' altresi' affidata, in ipotesi di fusione di societa' di persone con societa' di capitali, la relazione di stima del patrimonio della societa' di persone a norma dell'articolo 2343.
 
-La relazione di cui al primo comma non e' richiesta se vi rinunciano all'unanimita' i soci di ciascuna societa' partecipante alla fusione.
+La relazione di cui al primo comma non e' richiesta se vi rinunciano all'unanimita' i soci e i possessori di altri strumenti finanziari che attribuiscono il diritto di voto di ciascuna societa' partecipante alla fusione.
