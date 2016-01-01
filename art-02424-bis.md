@@ -15,3 +15,5 @@ Le attivita' oggetto di contratti di compravendita con obbligo di retrocessione 
 Nella voce ratei e risconti attivi devono essere iscritti i proventi di competenza dell'esercizio esigibili in esercizi successivi, e i costi sostenuti entro la chiusura dell'esercizio ma di competenza di esercizi successivi. Nella voce ratei e risconti passivi devono essere iscritti i costi di competenza dell'esercizio esigibili in esercizi successivi e i proventi percepiti entro la chiusura dell'esercizio ma di competenza di esercizi successivi.
 
 Possono essere iscritte in tali voci soltanto quote di costi e proventi, comuni a due o piu' esercizi, l'entita' dei quali vari in ragione del tempo.
+
+Le azioni proprie sono rilevate in bilancio a diretta riduzione del patrimonio netto, ai sensi di quanto disposto dal terzo comma dell'articolo 2357-ter.

@@ -2,9 +2,9 @@
 
 (Bilancio e distribuzione degli utili ai soci).
 
-Il bilancio deve essere redatto con l'osservanza degli articoli da 2423, 2423-bis, 2423-ter, 2424, 2424-bis, 2425, 2425-bis, 2426, 2427, 2428, 2429, 2430 e 2431, salvo quanto disposto dall'articolo 2435-bis. Esso e' presentato ai soci entro il termine stabilito dall'atto costitutivo e comunque non superiore a centoventi giorni dalla chiusura dell'esercizio sociale, salva la possibilita' di un maggior termine nei limiti ed alle condizioni previsti dal secondo comma dell'articolo 2364.
+Il bilancio deve essere redatto con l'osservanza delle disposizioni di cui alla sezione IX, del capo V del presente libro. Esso e' presentato ai soci entro il termine stabilito dall'atto costitutivo e comunque non superiore a centoventi giorni dalla chiusura dell'esercizio sociale, salva la possibilita' di un maggior termine nei limiti ed alle condizioni previsti dal secondo comma dell'articolo 2364.
 
-Entro trenta giorni dalla decisione dei soci di approvazione del bilancio deve essere depositata presso l'ufficio del registro delle imprese, a norma dell'articolo 2435, copia del bilancio approvato ....
+Entro trenta giorni dalla decisione dei soci di approvazione del bilancio deve essere depositata presso l'ufficio del registro delle imprese, a norma dell'articolo 2435, copia del bilancio approvato.
 
 La decisione dei soci che approva il bilancio decide sulla distribuzione degli utili ai soci.
 

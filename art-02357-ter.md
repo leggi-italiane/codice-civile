@@ -6,4 +6,4 @@ Gli amministratori non possono disporre delle azioni acquistate a norma dei due 
 
 Finche' le azioni restano in proprieta' della societa', il diritto agli utili e il diritto di opzione sono attribuiti proporzionalmente alle altre azioni. Il diritto di voto e' sospeso, ma le azioni proprie sono tuttavia computate ai fini del calcolo delle maggioranze e delle quote richieste per la costituzione e per le deliberazioni dell'assemblea. Nelle societa' che fanno ricorso al mercato del capitale di rischio il computo delle azioni proprie e' disciplinato dall'articolo 2368, terzo comma.
 
-Una riserva indisponibile pari all'importo delle azioni proprie iscritto all'attivo del bilancio deve essere costituita e mantenuta finche' le azioni non siano trasferite o annullate.
+L'acquisto di azioni proprie comporta una riduzione del patrimonio netto di eguale importo, tramite l'iscrizione nel passivo del bilancio di una specifica voce, con segno negativo.
