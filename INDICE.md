@@ -217,6 +217,7 @@
 - [Art. 218.](art-00218.md)
 - [Art. 219.](art-00219.md)
 - [Art. 230-bis.](art-00230-bis.md)
+- [Art. 230-ter.](art-00230-ter.md)
 - [Art. 231.](art-00231.md)
 - [Art. 232.](art-00232.md)
 - [Art. 234.](art-00234.md)
