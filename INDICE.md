@@ -2734,6 +2734,8 @@
 - [Art. 2633.](art-02633.md)
 - [Art. 2634.](art-02634.md)
 - [Art. 2635.](art-02635.md)
+- [Art. 2635-bis.](art-02635-bis.md)
+- [Art. 2635-ter.](art-02635-ter.md)
 - [Art. 2636.](art-02636.md)
 - [Art. 2637.](art-02637.md)
 - [Art. 2638.](art-02638.md)
