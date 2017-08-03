@@ -57,6 +57,7 @@
 - [Art. 40.](art-00040.md)
 - [Art. 41.](art-00041.md)
 - [Art. 42.](art-00042.md)
+- [Art. 42-bis](art-00042-bis.md)
 - [Art. 43.](art-00043.md)
 - [Art. 44.](art-00044.md)
 - [Art. 45.](art-00045.md)
