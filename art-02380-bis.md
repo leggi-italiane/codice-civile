@@ -2,7 +2,7 @@
 
 (Amministrazione della societa').
 
-La gestione dell'impresa spetta esclusivamente agli amministratori, i quali compiono le operazioni necessarie per l'attuazione dell'oggetto sociale.
+La gestione dell'impresa si svolge nel rispetto della disposizione di cui all'articolo 2086, secondo comma, e spetta esclusivamente agli amministratori, i quali compiono le operazioni necessarie per l'attuazione dell'oggetto sociale.
 
 L'amministrazione della societa' puo' essere affidata anche a non soci.
 

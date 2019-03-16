@@ -2,7 +2,7 @@
 
 (Consiglio di gestione).
 
-La gestione dell'impresa spetta esclusivamente al consiglio di gestione, il quale compie le operazioni necessarie per l'attuazione dell'oggetto sociale. Puo' delegare proprie attribuzioni ad uno o piu' dei suoi componenti; si applicano in tal caso il terzo, quarto e quinto comma dell'articolo 2381.
+La gestione dell'impresa si svolge nel rispetto della disposizione di cui all'articolo 2086, secondo comma, e spetta esclusivamente al consiglio di gestione, il quale compie le operazioni necessarie per l'attuazione dell'oggetto sociale. Puo' delegare proprie attribuzioni ad uno o piu' dei suoi componenti; si applicano in tal caso il terzo, quarto e quinto comma dell'articolo 2381.
 
 E' costituito da un numero di componenti, anche non soci, non inferiore a due.
 
