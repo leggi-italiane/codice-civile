@@ -6,4 +6,4 @@ La nomina dei liquidatori e la determinazione dei loro poteri, comunque avvenuta
 
 Alla denominazione sociale deve essere aggiunta l'indicazione trattarsi di societa' in liquidazione.
 
-Avvenuta l'iscrizione di cui al primo comma gli amministratori cessano dalla carica e consegnano ai liquidatori i libri sociali, una situazione dei conti alla data di effetto dello scioglimento ed un rendiconto sulla loro gestione relativo al periodo successivo all'ultimo bilancio approvato. Di tale consegna viene redatto apposito verbale.
+Avvenuta l'iscrizione di cui al primo comma gli amministratori cessano dalla carica e consegnano ai liquidatori i libri sociali, una situazione dei conti alla data di effetto dello scioglimento ed un rendiconto sulla loro gestione relativo al periodo successivo all'ultimo bilancio approvato. Di tale consegna viene redatto apposito verbale. Quando nei confronti della societa' e' stata aperta la procedura di liquidazione giudiziale o di liquidazione controllata, il rendiconto sulla gestione e' consegnato anche, rispettivamente, al curatore o al liquidatore della liquidazione controllata.
