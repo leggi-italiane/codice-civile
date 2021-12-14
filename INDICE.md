@@ -2585,6 +2585,7 @@
 - [Art. 2506-quater.](art-02506-quater.md)
 - [Art. 2507.](art-02507.md)
 - [Art. 2508.](art-02508.md)
+- [Art. 2508-bis.](art-02508-bis.md)
 - [Art. 2509.](art-02509.md)
 - [Art. 2509-bis.](art-02509-bis.md)
 - [Art. 2510.](art-02510.md)
