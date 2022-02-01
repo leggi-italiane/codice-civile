@@ -8,7 +8,7 @@ Le societa', che non abbiano emesso titoli negoziati in mercati regolamentati, p
 
 3) dipendenti occupati in media durante l'esercizio: 50 unita'.
 
-Nel bilancio in forma abbreviata lo stato patrimoniale comprende solo le voci contrassegnate nell'articolo 2424 con lettere maiuscole e con numeri romani; le voci A e D dell'attivo possono essere comprese nella voce CII; ... la voce E del passivo puo' essere compresa nella voce D; nelle voci CII dell'attivo e D del passivo devono essere separatamente indicati i crediti e i debiti esigibili oltre l'esercizio successivo. Le societa' che redigono il bilancio in forma abbreviata sono esonerate dalla redazione del rendiconto finanziario.
+Nel bilancio in forma abbreviata lo stato patrimoniale comprende solo le voci contrassegnate nell'articolo 2424 con lettere maiuscole e con numeri romani; le voci A e D dell'attivo possono essere comprese nella voce CII; la voce E del passivo puo' essere compresa nella voce D; nelle voci CII dell'attivo e D del passivo devono essere separatamente indicati i crediti e i debiti esigibili oltre l'esercizio successivo. Le societa' che redigono il bilancio in forma abbreviata sono esonerate dalla redazione del rendiconto finanziario.
 
 Nel conto economico del bilancio in forma abbreviata le seguenti voci previste dall'articolo 2425 possono essere tra loro raggruppate:
 
@@ -20,15 +20,15 @@ voci B10(a), B10(b),B10(c)
 
 voci C16(b) e C16(c)
 
-voci D18(a), D18(b), D18(c) , D18(d)
+voci D18(a), D18(b), D18(c), D18(d) (246)
 
-voci D19(a), D19(b), D19(c) , D19(d)
+voci D19(a), D19(b), D19(c), D19(d) (246)
 
 COMMA ABROGATO DAL D.LGS. 18 AGOSTO 2015, N. 139.
 
-Fermo restando le indicazioni richieste dal terzo, quarto e quinto comma dell'articolo 2423, dal secondo e quinto comma dell'articolo 2423-ter, dal secondo comma dell'articolo 2424, dal primo comma, numeri 4) e 6), dell'articolo 2426, la nota integrativa fornisce le indicazioni richieste dal primo comma dell'articolo 2427, numeri 1), 2), 6), per quest'ultimo limitatamente ai soli debiti senza indicazione della ripartizione geografica, 8), 9), 13), 15), per quest'ultimo anche omettendo la ripartizione per categoria, 16), 22-bis), 22-ter), per quest'ultimo anche omettendo le indicazioni riguardanti gli effetti patrimoniali, finanziari ed economici, 22-quater), 22-sexies), per quest'ultimo anche omettendo l'indicazione del luogo in cui e' disponibile la copia del bilancio consolidato, nonche' dal primo comma dell'articolo 2427-bis, numero 1).
+Fermo restando le indicazioni richieste dal terzo, quarto e quinto comma dell'articolo 2423, dal secondo , quinto e sesto comma dell'articolo 2423-ter, dal secondo comma dell'articolo 2424, dal primo comma, numeri 4) e 6), dell'articolo 2426, la nota integrativa fornisce le indicazioni richieste dal primo comma dell'articolo 2427, numeri 1), 2), 6), per quest'ultimo limitatamente ai soli debiti senza indicazione della ripartizione geografica, 8), 9), 13), 15), per quest'ultimo anche omettendo la ripartizione per categoria, 16), 22-bis), 22-ter), per quest'ultimo anche omettendo le indicazioni riguardanti gli effetti patrimoniali, finanziari ed economici, 22-quater), 22-sexies), per quest'ultimo anche omettendo l'indicazione del luogo in cui e' disponibile la copia del bilancio consolidato, nonche' dal primo comma dell'articolo 2427-bis, numero 1).
 
-Le societa' possono limitare l'informativa richiesta ai sensi dell'articolo 2427, primo comma, numero 22-bis, alle operazioni realizzate direttamente o indirettamente con i loro maggiori azionisti ed a quelle con i membri degli organi di amministrazione e controllo, nonche'con le imprese in cui la societa' stessa detiene una partecipazione.
+Le societa' possono limitare l'informativa richiesta ai sensi dell'articolo 2427, primo comma, numero 22-bis, alle operazioni realizzate direttamente o indirettamente con i loro maggiori azionisti ed a quelle con i membri degli organi di amministrazione e controllo, nonche' con le imprese in cui la societa' stessa detiene una partecipazione.
 
 Qualora le societa' indicate nel primo comma forniscano nella nota integrativa le informazioni richieste dai numeri 3) e 4) dell'articolo 2428, esse sono esonerate dalla redazione della relazione sulla gestione.
 

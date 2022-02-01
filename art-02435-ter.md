@@ -21,3 +21,5 @@ Fatte salve le norme del presente articolo, gli schemi di bilancio e i criteri d
 Non sono applicabili le disposizioni di cui al quinto comma dell'articolo 2423 e al numero 11-bis del primo comma dell'articolo 2426.
 
 Le societa' che si avvalgono delle esenzioni previste del presente articolo devono redigere il bilancio, a seconda dei casi, in forma abbreviata o in forma ordinaria quando per il secondo esercizio consecutivo abbiano superato due dei limiti indicati nel primo comma.
+
+Agli enti di investimento e alle imprese di partecipazione finanziaria non si applicano le disposizioni previste dal presente articolo, dal sesto comma dell'articolo 2435-bis e dal secondo comma dell'articolo 2435-bis con riferimento alla facolta' di comprendere la voce D dell'attivo nella voce CII e la voce E del passivo nella voce D.

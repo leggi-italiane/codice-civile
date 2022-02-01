@@ -12,4 +12,4 @@ Le voci precedute da numeri arabi devono essere adattate quando lo esige la natu
 
 Per ogni voce dello stato patrimoniale e del conto economico deve essere indicato l'importo della voce corrispondente dell'esercizio precedente. Se le voci non sono comparabili, quelle relative all'esercizio precedente devono essere adattate; la non comparabilita' e l'adattamento o l'impossibilita' di questo devono essere segnalati e commentati nella nota integrativa.
 
-Sono vietati i compensi di partite.
+Sono vietati i compensi di partite. Nei casi in cui la compensazione e' ammessa dalla legge, sono indicati nella nota integrativa gli importi lordi oggetto di compensazione.
