@@ -10,4 +10,4 @@ Il decreto, notificato agli interessati ed al terzo debitore, costituisce titolo
 
 L'opposizione e' regolata dalle norme che disciplinano il procedimento relativo allo stato delle persone, ai minorenni e alle famiglie.
 
-Le parti ed il terzo debitore possono sempre chiedere, con le medesime forme ..., la modificazione e la revoca del provvedimento.
+Le parti ed il terzo debitore possono sempre chiedere, con le medesime forme, la modificazione e la revoca del provvedimento.
