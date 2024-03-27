@@ -2283,6 +2283,7 @@
 - [Art. 2324.](art-02324.md)
 - [Art. 2325.](art-02325.md)
 - [Art. 2325-bis](art-02325-bis.md)
+- [Art. 2325-ter](art-02325-ter.md)
 - [Art. 2326.](art-02326.md)
 - [Art. 2327.](art-02327.md)
 - [Art. 2328.](art-02328.md)
