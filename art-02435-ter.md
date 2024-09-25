@@ -4,9 +4,9 @@
 
 Sono considerate micro-imprese le societa' di cui all'articolo 2435-bis che nel primo esercizio o, successivamente, per due esercizi consecutivi, non abbiano superato due dei seguenti limiti:
 
-1) totale dell'attivo dello stato patrimoniale: 175.000 euro;
+1) totale dell'attivo dello stato patrimoniale: 220.000 euro;
 
-2) ricavi delle vendite e delle prestazioni: 350.000 euro;
+2) ricavi delle vendite e delle prestazioni: 440.000 euro;
 
 3) dipendenti occupati in media durante l'esercizio: 5 unita'.
 

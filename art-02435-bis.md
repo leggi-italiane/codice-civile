@@ -4,7 +4,9 @@
 
 Le societa', che non abbiano emesso titoli negoziati in mercati regolamentati, possono redigere il bilancio in forma abbreviata quando, nel primo esercizio o, successivamente, per due esercizi consecutivi, non abbiano superato due dei seguenti limiti:
 
-1) totale dell'attivo dello stato patrimoniale: 4.400.000 euro; 2)ricavi delle vendite e delle prestazioni: 8.800.000 euro;
+1) totale dell'attivo dello stato patrimoniale: 5.500.000 euro;
+
+2)ricavi delle vendite e delle prestazioni: 11.000.000 euro;
 
 3) dipendenti occupati in media durante l'esercizio: 50 unita'.
 
@@ -26,7 +28,7 @@ voci D19(a), D19(b), D19(c), D19(d) (246)
 
 COMMA ABROGATO DAL D.LGS. 18 AGOSTO 2015, N. 139.
 
-Fermo restando le indicazioni richieste dal terzo, quarto e quinto comma dell'articolo 2423, dal secondo , quinto e sesto comma dell'articolo 2423-ter, dal secondo comma dell'articolo 2424, dal primo comma, numeri 4) e 6), dell'articolo 2426, la nota integrativa fornisce le indicazioni richieste dal primo comma dell'articolo 2427, numeri 1), 2), 6), per quest'ultimo limitatamente ai soli debiti senza indicazione della ripartizione geografica, 8), 9), 13), 15), per quest'ultimo anche omettendo la ripartizione per categoria, 16), 22-bis), 22-ter), per quest'ultimo anche omettendo le indicazioni riguardanti gli effetti patrimoniali, finanziari ed economici, 22-quater), 22-sexies), per quest'ultimo anche omettendo l'indicazione del luogo in cui e' disponibile la copia del bilancio consolidato, nonche' dal primo comma dell'articolo 2427-bis, numero 1).
+Fermo restando le indicazioni richieste dal terzo, quarto e quinto comma dell'articolo 2423, dal secondo, quinto e sesto comma dell'articolo 2423-ter, dal secondo comma dell'articolo 2424, dal primo comma, numeri 4) e 6), dell'articolo 2426, la nota integrativa fornisce le indicazioni richieste dal primo comma dell'articolo 2427, numeri 1), 2), 6), per quest'ultimo limitatamente ai soli debiti senza indicazione della ripartizione geografica, 8), 9), 13), 15), per quest'ultimo anche omettendo la ripartizione per categoria, 16), 22-bis), 22-ter), per quest'ultimo anche omettendo le indicazioni riguardanti gli effetti patrimoniali, finanziari ed economici, 22-quater), 22-sexies), per quest'ultimo anche omettendo l'indicazione del luogo in cui e' disponibile la copia del bilancio consolidato, nonche' dal primo comma dell'articolo 2427-bis, numero 1).
 
 Le societa' possono limitare l'informativa richiesta ai sensi dell'articolo 2427, primo comma, numero 22-bis, alle operazioni realizzate direttamente o indirettamente con i loro maggiori azionisti ed a quelle con i membri degli organi di amministrazione e controllo, nonche' con le imprese in cui la societa' stessa detiene una partecipazione.
 
