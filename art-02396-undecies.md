@@ -1,4 +1,4 @@
-## Art. 2386.
+## Art. 2396-undecies.
 
 (Sostituzione degli amministratori)..
 
@@ -6,7 +6,7 @@ Se nel corso dell'esercizio vengono a mancare uno o piu' amministratori, gli alt
 
 Se viene meno la maggioranza degli amministratori nominati dall'assemblea, quelli rimasti in carica devono convocare l'assemblea perche' provveda alla sostituzione dei mancanti.
 
-Salvo diversa disposizione dello statuto o dell'assemblea, gli amministratori nominati ai sensi del comma precedente scadono insieme con quelli in carica all'atto della loro nomina.
+Salvo diversa disposizione dello statuto o dell'assemblea, gli amministratori nominati ai sensi del secondo comma scadono insieme con quelli in carica all'atto della loro nomina.
 
 Se particolari disposizioni dello statuto prevedono che a seguito della cessazione di taluni amministratori cessi l'intero consiglio, l'assemblea per la nomina del nuovo consiglio e' convocata d'urgenza dagli amministratori rimasti in carica; lo statuto puo' tuttavia prevedere l'applicazione in tal caso di quanto disposto nel successivo comma.
 

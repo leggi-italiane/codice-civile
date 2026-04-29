@@ -2,18 +2,8 @@
 
 (Poteri del collegio sindacale)..
 
-I sindaci possono in qualsiasi momento procedere, anche
+I sindaci possono in qualsiasi momento procedere, anche individualmente, ad atti di ispezione e di controllo.
 
-individualmente, ad atti di ispezione e di controllo.
+Nell'espletamento di specifiche operazioni di ispezione e di controllo i sindaci sotto la propria responsabilita' ed a proprie spese possono avvalersi di propri dipendenti ed ausiliari che non si trovino in una delle condizioni previste dall'articolo 2396-septies.
 
-Il collegio sindacale puo' chiedere agli amministratori notizie, anche con riferimento a societa' controllate, sull'andamento delle operazioni sociali o su determinati affari. Puo' altresi' scambiare informazioni con i corrispondenti organi delle societa' controllate in merito ai sistemi di amministrazione e controllo ed all'andamento generale dell'attivita' sociale.
-
-Gli accertamenti eseguiti devono risultare dal libro previsto
-
-dall'articolo 2421, primo comma, n. 5).
-
-Nell'espletamento di specifiche operazioni di ispezione e di controllo i sindaci sotto la propria responsabilita' ed a proprie spese possono avvalersi di propri dipendenti ed ausiliari che non si trovino in una delle condizioni previste dall'articolo 2399.
-
-L'organo amministrativo puo' rifiutare agli ausiliari e ai
-
-dipendenti dei sindaci l'accesso a informazioni riservate.
+L'organo amministrativo puo' rifiutare agli ausiliari e ai dipendenti dei sindaci l'accesso a informazioni riservate.
